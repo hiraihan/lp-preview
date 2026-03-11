@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kedai Ciamik | Wonton Pedas & Dimsum Mentai</title>
+  <meta name="description"
+    content="Pesan Wonton Kering, Wonton Kuah Pedas, dan Dimsum Mentai di Kedai Ciamik. Nikmati sensasi pedas dan gurih yang luar biasa!">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Inter:wght@400;500&display=swap"
+    rel="stylesheet">
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">Kedai <span>Ciamik</span></a>
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fas fa-bars"></i>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#hero" class="nav-links">Beranda</a></li>
+        <li><a href="#menu" class="nav-links">Menu Kami</a></li>
+        <li><a href="#about" class="nav-links">Tentang</a></li>
+        <li><a href="https://wa.me/6281234567890?text=Halo%20Kedai%20Ciamik,%20saya%20ingin%20pesan" target="_blank"
+            class="nav-links btn-nav">Pesan Sekarang</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Sensasi Pedas yang <span class="highlight">Bikin Nagih!</span></h1>
+      <p class="hero-subtitle">Mulai dari Wonton Kuah Pedas yang membakar lidah hingga Dimsum Mentai yang lumer di
+        mulut. Siap menggoyang lidah Anda hari ini?</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/6281234567890?text=Halo%20Kedai%20Ciamik,%20saya%20ingin%20pesan" target="_blank"
+          class="btn btn-primary"><i class="fab fa-whatsapp"></i> Pesan via WhatsApp</a>
+        <a href="#menu" class="btn btn-secondary">Lihat Menu</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Section -->
+  <section class="menu-section" id="menu">
+    <div class="section-title reveal">
+      <h2>Menu Andalan <span class="highlight">Kami</span></h2>
+      <p>Pilih favoritmu dan rasakan ledakan rasanya</p>
+    </div>
+    <div class="menu-grid">
+      <!-- Item 1 -->
+      <div class="menu-card reveal">
+        <div class="menu-img-wrapper">
+          <!-- Image path will be populated from generated assets -->
+          <img src="assets/wonton_kering.png" alt="Wonton Kering" loading="lazy"
+            onerror="this.src='https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&q=80&w=800';">
+        </div>
+        <div class="menu-info">
+          <h3>Wonton Kering Chili Oil</h3>
+          <p>Wonton gurih berisi ayam udang premium, diaduk dengan racikan chili oil rahasia kaya rempah.</p>
+          <div class="menu-footer">
+            <span class="price">Rp 20.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Wonton%20Kering" target="_blank"
+              class="btn-order"><i class="fas fa-shopping-cart"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- Item 2 -->
+      <div class="menu-card reveal" style="transition-delay: 0.1s;">
+        <div class="menu-img-wrapper badge-wrapper">
+          <span class="badge">Best Seller 🔥</span>
+          <img src="assets/wonton_kuah_pedas.png" alt="Wonton Kuah Pedas" loading="lazy"
+            onerror="this.src='https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&q=80&w=800';">
+        </div>
+        <div class="menu-info">
+          <h3>Wonton Kuah Pedas</h3>
+          <p>Kenikmatan wonton kuah dengan kaldu ayam yang kaya rasa dan tingkat kepedasan yang nendang.</p>
+          <div class="menu-footer">
+            <span class="price">Rp 22.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Wonton%20Kuah%20Pedas"
+              target="_blank" class="btn-order"><i class="fas fa-shopping-cart"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- Item 3 -->
+      <div class="menu-card reveal" style="transition-delay: 0.2s;">
+        <div class="menu-img-wrapper">
+          <img src="assets/dimsum_mentai.png" alt="Dimsum Mentai" loading="lazy"
+            onerror="this.src='https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&q=80&w=800';">
+        </div>
+        <div class="menu-info">
+          <h3>Dimsum Saus Mentai</h3>
+          <p>Dimsum kukus lembut disiram saus mentai spesial yang di-torch sempurna hingga lumer dan wangi.</p>
+          <div class="menu-footer">
+            <span class="price">Rp 25.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Dimsum%20Mentai" target="_blank"
+              class="btn-order"><i class="fas fa-shopping-cart"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="about-container reveal">
+      <div class="about-text">
+        <h2>Lebih Dari Sekadar <span class="highlight">Rasa Pedas</span></h2>
+        <p>Di <strong>Kedai Ciamik</strong>, kami percaya bahwa makanan pedas tidak hanya tentang membakar lidah, tetapi
+          juga tentang harmoni rasa. Menggunakan bahan premium pilihan dan resep ciptaan sendiri, setiap gigitan wonton
+          dan dimsum kami dibuat sepenuh hati.</p>
+        <div class="stats-container">
+          <div class="stat-item">
+            <i class="fas fa-pepper-hot"></i>
+            <h4>100% Pedas Asli</h4>
+            <p>Menggunakan cabai segar</p>
+          </div>
+          <div class="stat-item">
+            <i class="fas fa-leaf"></i>
+            <h4>Tanpa Pengawet</h4>
+            <p>Bahan segar setiap hari</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>Kedai <span>Ciamik</span></h2>
+        <p>Spicy, Savory, and Simply Delicious. UMKM kuliner pilihan Anda.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Lebih Lanjut</h3>
+        <ul>
+          <li><a href="#hero">Beranda</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">Tentang Kami</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Kontak</h3>
+        <p><i class="fab fa-whatsapp"></i> +62 812-3456-7890</p>
+        <p><i class="fab fa-instagram"></i> @kedaiciamik</p>
+        <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Kedai Ciamik. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/6281234567890?text=Halo%20Kedai%20Ciamik,%20saya%20ingin%20pesan" target="_blank"
+    class="fab-wa" aria-label="Chat WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
